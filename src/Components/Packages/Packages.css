@@ -1,0 +1,41 @@
+.bookingBtn {
+    background-color: #3367C1;
+    color: white;
+    border: 1px solid #ccc;
+    padding: 10px 20px;
+    cursor: pointer;
+    text-align: left;
+    border-radius: 0 !important; /* Set to 0 for square edges */
+    transition: background-color 0.3s ease;
+    outline: none; /* Remove default focus outline */
+  }
+  
+  .bookingBtn:focus,
+  .bookingBtn:active {
+    outline: none;
+    box-shadow: none; /* Optional: also remove any box-shadow on focus/active */
+  }
+  
+  .bookedbtn {
+    background-color: #f2f2f2;
+    color: #3367C1;
+    padding: 10px 20px;
+    border: 1px solid #ccc;
+    border-radius: 0 !important;
+    outline: none;
+  }
+  
+  .bookedbtn:focus,
+  .bookedbtn:active {
+    outline: none;
+    box-shadow: none;
+  }
+  
+  .packageImg img{
+    height: 300px;
+    width: 400px;
+  }
+
+.seatBtn{
+  background-color: #3367C1;
+}

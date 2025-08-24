@@ -1,0 +1,18 @@
+.TourBtn button{
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    padding: 10px 20px;
+    width: 300px;
+    margin-top: 10px;
+    cursor: pointer;
+    text-align: left;
+    transition: background-color 0.3s ease;
+}
+.TourBtn button:hover{
+    background-color: #3367C1;
+    color: white;
+    border: 1px solid #3367C1;
+}
+.fa-circle-right{
+    margin-right: 10px;
+}

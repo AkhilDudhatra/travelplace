@@ -1,0 +1,19 @@
+/* Featured_packages.css */
+
+/* Add the zoom-in effect to the images */
+.card-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.3s ease; /* Smooth transition for the zoom effect */
+  }
+  
+  .card-img:hover {
+    transform: scale(1.1); /* Zoom in effect */
+  }
+  .featured-package-title{
+    color: rgba(0, 0, 0, 0.837);
+  }
+  .featured-package-title:hover{
+    color: #3367C1;
+  }

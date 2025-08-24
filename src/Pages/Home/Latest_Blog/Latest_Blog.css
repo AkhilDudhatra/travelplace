@@ -1,0 +1,20 @@
+.custom-card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  border-radius: 15px;
+  min-height: 430px; /* सभी cards same height */
+}
+
+.custom-card:hover {
+  transform: perspective(1000px) rotateY(6deg) scale(1.02);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.btn-like {
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+.btn-like:hover {
+  transform: scale(1.2);
+}

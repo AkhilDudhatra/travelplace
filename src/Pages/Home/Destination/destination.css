@@ -1,0 +1,20 @@
+.destinationButton{
+    background-color: #333333;
+    transition: background-color 0.3s, border 0.3s;
+    border: 1px solid transparent; /* Maintain space for the border */
+}
+
+.destinationButton:hover{
+    background-color: #3367C1;
+    border: 1px solid #3367C1;
+}
+
+.allDestinationButton{
+    background-color: #3367C1;
+    transition: background-color 0.3s, border 0.3s;
+    border: 1px solid transparent; /* Maintain space for the border */
+}
+.allDestinationButton:hover{
+    background-color: #333333f7;
+    border: 1px solid #333333f7;
+}

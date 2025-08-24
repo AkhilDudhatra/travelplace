@@ -1,0 +1,52 @@
+.contactbg{
+    background-color: #F6F6F6;
+}
+.contacSubmitBtn{
+    background-color: #3367C1;
+    padding: 8px 20px;
+    border: 1px solid #3367C1;
+    color: white;
+}
+
+.contacSubmitBtn:hover{
+    background-color: #333333;    
+    border: 1px solid #3367C1;
+}
+
+.contactBtn{
+    background-color: #3367C1;
+    padding: 8px 20px;
+    border: 1px solid #3367C1;
+}
+.contactBtn:hover{
+    background-color: #333333;
+}
+
+/* underline */
+.contact-heading {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 10px;
+  }
+  
+  .contact-heading::before,
+  .contact-heading::after {
+    content: "";
+    position: absolute;
+    height: 2px;
+    left: 0;
+    background-color: #3367C1;
+    border-radius: 2px;
+  }
+  
+  .contact-heading::before {
+    width: 100%;
+    height: 1px;
+    bottom: 0;
+  }
+  
+  .contact-heading::after {
+    width: 70%;
+    bottom: 5px;
+  }
+  
